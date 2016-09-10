@@ -1,1 +1,1 @@
-Welcome to the PRIME-Server wiki!
+View the [Protocol](https://github.com/s3inlc/PRIME-Server/wiki/Protocol) page for the communication protocol between the servers and the clients.
