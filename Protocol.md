@@ -1,5 +1,3 @@
-# Protocol
-
 IMPORTANT: Message contents are always sent base64 encoded!
 
 ## Main Server <-> Client
