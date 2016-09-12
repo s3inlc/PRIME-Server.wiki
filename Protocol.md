@@ -34,9 +34,10 @@ Server: SPING:<identifier>
 ## Slave Server <-> Client
 
 Get the data from given IDs (calculated with defined method):
+The IDs are set or unset with 1/0 and ordered, so the GTMSG value has always the length of the number of IDs on the servers. The client will randomly set which IDs he wants.
 
 ```
-Client: GTMSG:{<id>;<id>;<id>;...}
+Client: GTMSG:{(0|1)+}
 Server: GTMSG:OK:<data>
 Server: GTMSG:FAIL:<reason>
 ```
